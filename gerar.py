@@ -239,7 +239,7 @@ Pontos bordô: cada vez que o sinal passa por zero a subir — o início de um n
 </main>
 <footer>
 Joaquim Paulino (Quim Manel) · Mestrado em Educação em Informática · Dados recolhidos com phyphox (Osciloscópio de som) ·
-Página gerada com Python (numpy, pandas, scipy) a partir de <code>gerar.py</code>.
+Página gerada com Python (numpy, pandas, scipy) a partir de <code>gerar.py</code>.<br><a href="Caderno_Executado_do_Assobio.html">Caderno executado (HTML)</a> · <a href="Caderno_do_Assobio.ipynb" download>Notebook Python (.ipynb)</a> · <a href="https://github.com/QuimManel/Assobio">Código e dados no GitHub</a>
 </footer>
 
 <script>
